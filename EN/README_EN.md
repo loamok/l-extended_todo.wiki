@@ -59,7 +59,7 @@ The application name will also be abbreviated to **let** or **LET** in this docu
 ## Database :
 
 ### Diagram :
-![Database schema](/doc/schema/dbSchema.png)
+![Database schema](/wiki/schema/dbSchema.png)
 
 You will find the complete database schema in xml format in the file [/doc/l-extended_todo_database_Schema.xml](/doc/l-extended_todo_database_Schema.xml), 
 this file can be used in [ondras](https://github.com/ondras) / **[wwwsqldesigner](https://github.com/ondras/wwwsqldesigner)**.
