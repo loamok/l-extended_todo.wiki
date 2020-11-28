@@ -55,7 +55,7 @@ Le nom de l'application sera également abrégé en **let** or **LET** dans cett
  - [x] [doctrine2-spatial](https://github.com/creof/doctrine2-spatial) : Manipuler des données spatiales (géométriques et géographiques), nous allons l'utiliser pour des informations géographiques avec lat et long et pour calculer les distances en surface. Oui, la géolocalisation sera une fonctionnalité importante de cette application.
 ## Base de données :
 ### Schema :
-![Database schema](/wiki/schema/dbSchema.png)
+![Database schema](/loamok/l-extended_todo/wiki/schema/dbSchema.png)
 
 Vous trouverez le schema complet de base de données au format xml dans le fichier 
 [/doc/l-extended_todo_database_Schema.xml](/doc/l-extended_todo_database_Schema.xml), 
